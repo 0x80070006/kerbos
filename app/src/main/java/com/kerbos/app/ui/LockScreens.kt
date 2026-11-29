@@ -175,7 +175,7 @@ fun LockScreen(activity: FragmentActivity) {
             Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(28.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            KerbosLogo(132.dp, Modifier.shadow(24.dp, CircleShape))
+            KerbosLogo(132.dp)
             Spacer(Modifier.height(20.dp))
             Text("Kerbos", style = MaterialTheme.typography.headlineLarge, color = Color.White)
             Text("Votre coffre est verrouillé", color = Color.White.copy(alpha = 0.8f))
@@ -273,7 +273,7 @@ fun SetupScreen(activity: FragmentActivity) {
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Center,
         ) {
-            KerbosLogo(120.dp, Modifier.shadow(24.dp, CircleShape))
+            KerbosLogo(120.dp)
             Spacer(Modifier.height(20.dp))
             Text("Bienvenue dans Kerbos", style = MaterialTheme.typography.headlineMedium, color = Color.White)
             Spacer(Modifier.height(8.dp))

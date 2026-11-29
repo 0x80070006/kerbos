@@ -16,53 +16,56 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.SideEffect
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.core.view.WindowCompat
 
-val Indigo = Color(0xFF3B1FCC)
-val IndigoDeep = Color(0xFF1E0F7A)
-val Violet = Color(0xFF7A4DF5)
-val Coral = Color(0xFFFF6B4A)
-val Cream = Color(0xFFFBF9F3)
-val Teal = Color(0xFF00A896)
-val Amber = Color(0xFFFFB020)
+// Charte Handle (commune aux applis 0x80070006) : neutres encre, accent violet Kerbos.
+val Indigo = Color(0xFF7C4DFF) // accent Kerbos, thème clair
+val IndigoDeep = Color(0xFF0B0E14) // encre
+val Violet = Color(0xFFA78BFA) // accent Kerbos, thème sombre
+val Coral = Color(0xFF8B5CF6) // accent Kerbos (boutons, icônes de réglages)
+val Cream = Color(0xFFF4F6F9) // fond clair
+val Teal = Color(0xFF0EA5B7) // teinte secondaire (cyan TelecomHand)
+val Amber = Color(0xFFF5B23D) // favoris, teinte tertiaire (ambre Bastion)
 
-val BrandGradient = Brush.linearGradient(listOf(IndigoDeep, Indigo, Violet))
+/** Plus de dégradé dans la charte : aplat encre. */
+val BrandGradient: Brush = SolidColor(IndigoDeep)
 
 private val LightColors = lightColorScheme(
     primary = Indigo, onPrimary = Color.White,
-    primaryContainer = Color(0xFFE4DFFF), onPrimaryContainer = Color(0xFF140067),
-    secondary = Coral, onSecondary = Color.White,
-    secondaryContainer = Color(0xFFFFDBD1), onSecondaryContainer = Color(0xFF3B0900),
-    tertiary = Teal, onTertiary = Color.White,
-    tertiaryContainer = Color(0xFFB9F2EA), onTertiaryContainer = Color(0xFF00201C),
-    background = Cream, onBackground = Color(0xFF1B1A22),
-    surface = Cream, onSurface = Color(0xFF1B1A22),
-    surfaceVariant = Color(0xFFE6E1F0), onSurfaceVariant = Color(0xFF494658),
-    outline = Color(0xFF7A7690), outlineVariant = Color(0xFFCBC5DA),
-    surfaceContainerLowest = Color.White, surfaceContainerLow = Color(0xFFF6F3FB),
-    surfaceContainer = Color(0xFFF0ECF8), surfaceContainerHigh = Color(0xFFEAE5F5),
-    surfaceContainerHighest = Color(0xFFE4DFF0),
-    error = Color(0xFFD32F45),
+    primaryContainer = Color(0xFFE9E1FF), onPrimaryContainer = Color(0xFF121620),
+    secondary = Color(0xFF5B6478), onSecondary = Color.White,
+    secondaryContainer = Color(0xFFE9ECF2), onSecondaryContainer = Color(0xFF121620),
+    tertiary = Color(0xFF15803D), onTertiary = Color.White,
+    tertiaryContainer = Color(0xFFDCFCE7), onTertiaryContainer = Color(0xFF052E16),
+    background = Cream, onBackground = Color(0xFF121620),
+    surface = Cream, onSurface = Color(0xFF121620),
+    surfaceVariant = Color(0xFFE9ECF2), onSurfaceVariant = Color(0xFF5B6478),
+    outline = Color(0xFF7D879B), outlineVariant = Color(0xFFD9DEE7),
+    surfaceContainerLowest = Color.White, surfaceContainerLow = Color(0xFFFAFBFC),
+    surfaceContainer = Color.White, surfaceContainerHigh = Color(0xFFEFF1F5),
+    surfaceContainerHighest = Color(0xFFE9ECF2),
+    error = Color(0xFFDC2626),
 )
 
 private val DarkColors = darkColorScheme(
-    primary = Color(0xFFC1B5FF), onPrimary = Color(0xFF240098),
-    primaryContainer = Color(0xFF3B1FCC), onPrimaryContainer = Color(0xFFE4DFFF),
-    secondary = Color(0xFFFF8F73), onSecondary = Color(0xFF5E1500),
-    secondaryContainer = Color(0xFF8A2A10), onSecondaryContainer = Color(0xFFFFDBD1),
-    tertiary = Color(0xFF5BDBC9), onTertiary = Color(0xFF003731),
-    tertiaryContainer = Color(0xFF005048), onTertiaryContainer = Color(0xFFB9F2EA),
-    background = Color(0xFF0E0C18), onBackground = Color(0xFFE6E1F2),
-    surface = Color(0xFF0E0C18), onSurface = Color(0xFFE6E1F2),
-    surfaceVariant = Color(0xFF2A2740), onSurfaceVariant = Color(0xFFC9C4DC),
-    outline = Color(0xFF938EA8), outlineVariant = Color(0xFF3F3B55),
-    surfaceContainerLowest = Color(0xFF09080F), surfaceContainerLow = Color(0xFF16132A),
-    surfaceContainer = Color(0xFF1B1832), surfaceContainerHigh = Color(0xFF24203D),
-    surfaceContainerHighest = Color(0xFF2E2A49),
-    error = Color(0xFFFF6B81),
+    primary = Violet, onPrimary = Color(0xFF0B0E14),
+    primaryContainer = Color(0xFF2E2754), onPrimaryContainer = Color(0xFFE6E9EF),
+    secondary = Color(0xFFA0A8B8), onSecondary = Color(0xFF0B0E14),
+    secondaryContainer = Color(0xFF1B2130), onSecondaryContainer = Color(0xFFE6E9EF),
+    tertiary = Color(0xFF4ADE80), onTertiary = Color(0xFF0B0E14),
+    tertiaryContainer = Color(0xFF14321F), onTertiaryContainer = Color(0xFFDCFCE7),
+    background = Color(0xFF0B0E14), onBackground = Color(0xFFE6E9EF),
+    surface = Color(0xFF0B0E14), onSurface = Color(0xFFE6E9EF),
+    surfaceVariant = Color(0xFF1B2130), onSurfaceVariant = Color(0xFFA0A8B8),
+    outline = Color(0xFF7D879B), outlineVariant = Color(0xFF2A3243),
+    surfaceContainerLowest = Color(0xFF080A0F), surfaceContainerLow = Color(0xFF10141C),
+    surfaceContainer = Color(0xFF121620), surfaceContainerHigh = Color(0xFF1B2130),
+    surfaceContainerHighest = Color(0xFF232A3A),
+    error = Color(0xFFF87171),
 )
 
 private val KerbosTypography = Typography().let { t ->

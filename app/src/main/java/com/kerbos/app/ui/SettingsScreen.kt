@@ -257,6 +257,7 @@ private fun AppearanceSettings() {
         if (dynOk) "Couleurs dérivées de votre fond d'écran" else "Nécessite Android 12 ou plus",
         p.dynamicColor.value, enabled = dynOk,
     ) { p.dynamicColor.set(it) }
+    AppIconPicker()
 
     SectionTitle("Liste des comptes")
     ChoiceRow(Icons.Rounded.FormatSize, Teal, "Taille des codes", listOf(0 to "Petite", 1 to "Normale", 2 to "Grande"), p.codeSize.value) { p.codeSize.set(it) }

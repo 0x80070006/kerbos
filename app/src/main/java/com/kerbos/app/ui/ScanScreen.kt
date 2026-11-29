@@ -42,6 +42,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -164,7 +165,7 @@ fun ScanScreen(nav: Nav) {
             )
             Box(
                 Modifier.align(Alignment.Center).size(260.dp)
-                    .border(4.dp, Brush.linearGradient(listOf(Coral, Violet, Indigo)), RoundedCornerShape(32.dp)),
+                    .border(4.dp, SolidColor(Violet), RoundedCornerShape(32.dp)),
             )
             Text(
                 "Visez le QR code 2FA", color = Color.White, fontWeight = FontWeight.SemiBold,

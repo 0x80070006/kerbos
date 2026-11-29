@@ -89,9 +89,8 @@ fun EntryAvatar(e: Entry, size: Dp, modifier: Modifier = Modifier) = EntryAvatar
 
 @Composable
 fun KerbosLogo(size: Dp, modifier: Modifier = Modifier) {
-    Box(modifier.size(size).clip(CircleShape).background(Cream), contentAlignment = Alignment.Center) {
-        Image(painterResource(R.drawable.kerbos_logo), contentDescription = "Kerbos", modifier = Modifier.size(size).padding(size * 0.02f))
-    }
+    // Tuile de la charte Handle : clé encre sur carré arrondi violet.
+    Image(painterResource(R.drawable.kerbos_mark), contentDescription = "Kerbos", modifier = modifier.size(size))
 }
 
 private val clipScope = CoroutineScope(Dispatchers.Main)

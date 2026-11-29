@@ -27,7 +27,6 @@
   <img src="screenshots/01-verrouillage.png" width="200" alt="Écran de verrouillage">
   <img src="screenshots/02-accueil.png" width="200" alt="Liste des codes">
   <img src="screenshots/13-accueil-sombre.png" width="200" alt="Liste des codes en thème sombre">
-  <img src="screenshots/06-synchro.png" width="200" alt="Réglages de synchronisation Nextcloud">
 </p>
 
 ## Pourquoi Kerbos
@@ -82,17 +81,6 @@ HTTPS obligatoire. Les autorités de certification installées par l'utilisateur
 |---|---|
 | **Import** | Aegis, 2FAS, andOTP (chiffrés ou non), Bitwarden et Bitwarden Authenticator, FreeOTP+, Raivo, Ente Auth et Proton (liens `otpauth://`), sauvegardes Kerbos. Doublons ignorés. |
 | **Export** | Sauvegarde Kerbos chiffrée, Aegis chiffré ou non (réimportable dans Aegis), liste `otpauth://`, QR codes Google Authenticator. |
-
-<details>
-<summary>Autres captures</summary>
-<br>
-<p align="center">
-  <img src="screenshots/04-edition.png" width="200" alt="Édition d'un compte">
-  <img src="screenshots/10-icones.png" width="200" alt="Choix de l'icône">
-  <img src="screenshots/05-parametres.png" width="200" alt="Paramètres">
-  <img src="screenshots/08-import-export.png" width="200" alt="Import et export">
-</p>
-</details>
 
 ## Compiler
 

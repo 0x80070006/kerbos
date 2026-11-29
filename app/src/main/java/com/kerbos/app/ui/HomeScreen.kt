@@ -162,8 +162,8 @@ fun HomeScreen(activity: MainActivity, nav: Nav) {
                 onClick = { showAdd = true },
                 icon = { Icon(Icons.Rounded.Add, null) },
                 text = { Text("Ajouter", fontWeight = FontWeight.Bold) },
-                containerColor = MaterialTheme.colorScheme.secondary,
-                contentColor = MaterialTheme.colorScheme.onSecondary,
+                containerColor = MaterialTheme.colorScheme.primary,
+                contentColor = MaterialTheme.colorScheme.onPrimary,
                 shape = RoundedCornerShape(20.dp),
             )
         },
